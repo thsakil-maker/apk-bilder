@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Zip2Apk</string>
+    <string name="nav_build">Build</string>
+    <string name="nav_keys">Keys</string>
+    <string name="nav_history">History</string>
+
+    <string name="hero_title">On-Device ZIP to APK Studio</string>
+    <string name="hero_subtitle">Inspect archives, zipalign native libraries and resources, and sign installable APKs with v1 + v2 signatures right on your phone.</string>
+    <string name="pick_zip_cta">Select ZIP or APK File</string>
+    <string name="pick_another_cta">Choose Different File</string>
+    <string name="supported_formats_hint">Supports .zip, .apk, .apks, and .xapk archives</string>
+
+    <string name="archive_summary_title">Archive Inspector</string>
+    <string name="entries_preview_title">Archive Contents</string>
+    <string name="build_options_title">Alignment &amp; Signing Options</string>
+    <string name="opt_align_resources">Align resources.arsc (4-byte STORED)</string>
+    <string name="opt_align_so_16k">Page-align native .so libs (16 KB)</string>
+    <string name="opt_strip_old_sigs">Strip old META-INF signatures before re-signing</string>
+    <string name="opt_sign_v1_v2">Apply APK Signature Scheme v1 + v2</string>
+
+    <string name="active_key_label">Signing Certificate</string>
+    <string name="build_apk_cta">Build &amp; Sign APK</string>
+    <string name="prepare_gradle_zip_cta">Export Auto-Build ZIP</string>
+    <string name="building_in_progress">Processing Archive…</string>
+
+    <string name="result_ready_title">Signed APK Ready</string>
+    <string name="result_gradle_ready_title">Auto-Build ZIP Ready</string>
+    <string name="save_apk_cta">Save APK</string>
+    <string name="save_zip_cta">Save ZIP</string>
+    <string name="share_cta">Share</string>
+
+    <string name="keys_title">Signing Keys</string>
+    <string name="keys_subtitle">RSA-2048 X.509 certificates stored locally on your device</string>
+    <string name="new_key_cta">New Signing Key</string>
+    <string name="key_cn_label">Common Name (CN)</string>
+    <string name="key_org_label">Organization (O)</string>
+    <string name="key_country_label">Country Code (C)</string>
+    <string name="key_years_label">Validity (Years)</string>
+    <string name="create_key_confirm">Generate Key</string>
+    <string name="cancel">Cancel</string>
+    <string name="active_badge">ACTIVE</string>
+    <string name="delete_key_cd">Delete signing key</string>
+
+    <string name="history_title">Build History</string>
+    <string name="history_subtitle">Recent APKs and prepared archives created on this device</string>
+    <string name="history_empty_title">No builds yet</string>
+    <string name="history_empty_subtitle">Pick any .zip, .apk, .apks, or .xapk file on the Build tab to inspect, align, and sign it on-device.</string>
+    <string name="clear_history_cta">Clear History</string>
+</resources>

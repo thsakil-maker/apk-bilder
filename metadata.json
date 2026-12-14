@@ -1,0 +1,6 @@
+{
+  "name": "Zip2Apk",
+  "description": "Inspect Android ZIP packages, zipalign, sign APKs on-device with v1/v2 signatures, and prepare Gradle project ZIPs for APK builds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
